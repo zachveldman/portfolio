@@ -1,0 +1,711 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Zachary Veldman | CS Portfolio</title>
+   <script src="https://cdn.tailwindcss.com"></script>
+
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+
+   <style>
+      /* Smooth scrollbar styling for the long source code container inside the pop-up */
+      .custom-scrollbar::-webkit-scrollbar {
+         width: 8px;
+         height: 8px;
+      }
+
+      .custom-scrollbar::-webkit-scrollbar-track {
+         background: #2d2d2d;
+      }
+
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+         background: #1f2937;
+         border-radius: 4px;
+      }
+
+         .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #10b981;
+         }
+   </style>
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans leading-normal tracking-normal">
+
+   <header class="max-w-4xl mx-auto pt-16 pb-8 px-4">
+      <h1 class="text-4xl font-bold text-white mb-2">Zachary Veldman</h1>
+      <p class="text-xl text-emerald-400 font-semibold mb-4">Computer Science Graduate</p>
+      <p class="text-gray-400 max-w-2xl">
+         Welcome to my local project portfolio. Below is a collection of a few of my projects that I have worked on throughout my time developing.
+      </p>
+      <div class="mt-6 flex flex-wrap gap-3">
+         <span class="text-sm bg-gray-800 text-gray-300 px-3 py-1 rounded-full border border-gray-700">📧 z.veldman04@gmail.com</span>
+         <a href="https://www.linkedin.com/in/zachary-veldman-b12756338/" target="_blank" class="text-sm bg-gray-800 text-gray-300 px-3 py-1 rounded-full border border-gray-700 hover:border-emerald-400 hover:text-white transition duration-200">
+            🔗 linkedin.com/in/zachary-veldman-b12756338
+         </a>
+         <a href="https://github.com/zachveldman" target="_blank" class="text-sm bg-gray-800 text-gray-300 px-3 py-1 rounded-full border border-gray-700 hover:border-emerald-400 hover:text-white transition duration-200">
+            🔗 github.com/zachveldman
+         </a>
+      </div>
+   </header>
+
+   <main class="max-w-4xl mx-auto px-4 py-8">
+
+      <h2 class="text-2xl font-bold text-white mb-6 border-b border-gray-800 pb-2">Featured Projects</h2>
+
+      <div class="space-y-12">
+
+         <div class="bg-gray-800 border border-gray-700 rounded-lg p-6 shadow-lg">
+            <div class="flex justify-between items-start flex-wrap gap-2">
+               <h3 class="text-xl font-bold text-white">Ocean Empire — Tycoon Game</h3>
+               <span class="text-xs bg-blue-950 text-blue-300 px-2.5 py-1 rounded font-mono">C# / Unity / Git</span>
+            </div>
+            <p class="text-sm text-gray-500 mt-1 italic">Senior Capstone Project (5-Member Team)</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-6 mt-4">
+               <div class="md:col-span-3">
+                  <p class="text-gray-300 leading-relaxed">
+                     A desktop strategy game developed as a senior capstone project. Engineered a turn-based tycoon game featuring a light, cartoon-ish medieval aesthetic set in an underwater world. Players manage critical resources to construct a deep-sea vessel in order to escape a coming nearby volcanic eruption before their turns expire.
+                  </p>
+               </div>
+
+               <div class="md:col-span-2">
+                  <div class="bg-gray-950 rounded-lg border border-gray-700 overflow-hidden aspect-video relative shadow-md">
+                     <img src="images/main-game-screen.png" alt="Ocean Empire Main Gameplay" class="w-full h-full object-cover cursor-pointer hover:opacity-90 transition" onclick="openImageModal(this)">
+                  </div>
+               </div>
+            </div> <div class="mt-4">
+               <a href="https://drive.google.com/file/d/1RlHIxGd0eT3mnsCYjT00XAHdwxUp7aun/view?usp=sharing" target="_blank" class="inline-flex items-center justify-center bg-emerald-500 hover:bg-emerald-600 text-gray-950 font-bold text-sm px-5 py-2.5 rounded-lg shadow-md transition duration-200 transform hover:-translate-y-0.5">
+                  💾 Download Ocean Empire (Windows Standalone .ZIP)
+               </a>
+            </div>
+
+            <div class="mt-6 bg-gray-900 p-6 rounded-xl border border-gray-700">
+               <h4 class="text-sm font-semibold text-blue-400 uppercase tracking-wider mb-4">Primary Contributions</h4>
+
+               <div class="space-y-8 text-sm text-gray-400">
+
+                  <div>
+                     <h5 class="text-white font-bold flex items-center gap-2 mb-1">
+                        🗺️ Map Node System & Cloud Cover
+                     </h5>
+                     <p class="pl-6 text-gray-300 leading-relaxed mb-3">
+                        Designed and developed the exploration unit map structure and visuals. Programmed the exploration path routing, dynamic position syncing for the exploration vessel icon, and event listeners that reveal a hidden map node when it is initially discovered.
+                     </p>
+
+                     <div class="pl-6 max-w-xl mb-3">
+                        <div class="bg-gray-950 rounded-lg border border-gray-800 overflow-hidden aspect-video relative shadow-md">
+                           <img src="images/map-decision-panel.png" alt="Map and Exploration Overlay" class="w-full h-full object-cover cursor-pointer hover:opacity-90 transition" onclick="openImageModal(this)">
+                        </div>
+                     </div>
+
+                     <p class="pl-6 text-xs text-gray-500 italic flex flex-wrap gap-1 items-center">
+                        <span>Click to view code:</span>
+                        <a href="https://gist.github.com/zachveldman/52b8ade5f087609b4b231f7bbde2eae3" target="_blank" class="text-emerald-400 font-mono hover:underline bg-gray-850 px-1.5 py-0.5 rounded border border-gray-800 hover:bg-emerald-950/30 transition">MapManager.cs ↗</a>
+                        <a href="https://gist.github.com/zachveldman/8eba0cd9f9ece6e63ff2b56dfaeaec4f" target="_blank" class="text-emerald-400 font-mono hover:underline bg-gray-850 px-1.5 py-0.5 rounded border border-gray-800 hover:bg-emerald-950/30 transition">MapNode.cs ↗</a>
+                        <a href="https://gist.github.com/zachveldman/d59fe9bd6cb24d65f8c2aeddb3ebf51b" target="_blank" class="text-emerald-400 font-mono hover:underline bg-gray-850 px-1.5 py-0.5 rounded border border-gray-800 hover:bg-emerald-950/30 transition">MapClouds.cs ↗</a>
+                     </p>
+                  </div>
+
+                  <div class="border-t border-gray-800 pt-6">
+                     <h5 class="text-white font-bold flex items-center gap-2 mb-1">
+                        ⏳ Turn Processing & Node Events
+                     </h5>
+                     <p class="pl-6 text-gray-300 leading-relaxed mb-3">
+                        Built the exploration's next turn events and synced it with the main game's turn manager. Implemented the exploration event database, with potential events grouped by the depth region they could occur in, and created the system to pull a random event each turn, based on the current exploration vessel depth.
+                     </p>
+                     <p class="pl-6 text-xs text-gray-500 italic flex flex-wrap gap-1 items-center">
+                        <span>Click to view code:</span>
+                        <a href="https://gist.github.com/zachveldman/d42afe00696afd90f22b8183b1de1c88" target="_blank" class="text-emerald-400 font-mono hover:underline bg-gray-850 px-1.5 py-0.5 rounded border border-gray-800 hover:bg-emerald-950/30 transition">ExplorationUnitManager.cs ↗</a>
+                        <a href="https://gist.github.com/zachveldman/a4c3fd9f45ccb9f91c7f9ee18c747fbf" target="_blank" class="text-emerald-400 font-mono hover:underline bg-gray-850 px-1.5 py-0.5 rounded border border-gray-800 hover:bg-emerald-950/30 transition">EventDatabase.cs ↗</a>
+                     </p>
+                  </div>
+
+                  <div class="border-t border-gray-800 pt-6">
+                     <h5 class="text-white font-bold flex items-center gap-2 mb-1">
+                        ⚓ Ship Entity Statistics & Cargo Tracking
+                     </h5>
+                     <p class="pl-6 text-gray-300 leading-relaxed mb-3">
+                        Coded the exploration vessel entity, with a fuel depreciation loop and hull health that could depreciate from events or excess depth pressure. Also included it's own inventory to hold items and resources gained from event results and tiered upgrades to increase fuel and health.
+                     </p>
+
+                     <div class="pl-6 max-w-xl mb-3">
+                        <div class="bg-gray-950 rounded-lg border border-gray-800 overflow-hidden aspect-video relative shadow-md">
+                           <img src="images/ship-cargo-panel.png" alt="Ship Inventory Cargo UI" class="w-full h-full object-cover cursor-pointer hover:opacity-90 transition" onclick="openImageModal(this)">
+                        </div>
+                     </div>
+
+                     <p class="pl-6 text-xs text-gray-500 italic flex flex-wrap gap-1 items-center">
+                        <span>Click to view code:</span>
+                        <a href="https://gist.github.com/zachveldman/453b5e62210ec9c1ab62a5b54ab050bb" target="_blank" class="text-emerald-400 font-mono hover:underline bg-gray-850 px-1.5 py-0.5 rounded border border-gray-800 hover:bg-emerald-950/30 transition">ShipManager.cs ↗</a>
+                        <a href="https://gist.github.com/zachveldman/6a576a3e3dad9c7324f29a2461704e3d" target="_blank" class="text-emerald-400 font-mono hover:underline bg-gray-850 px-1.5 py-0.5 rounded border border-gray-800 hover:bg-emerald-950/30 transition">ExploreEvents.cs ↗</a>
+                     </p>
+                  </div>
+
+                  <div class="border-t border-gray-800 pt-6">
+                     <h5 class="text-white font-bold flex items-center gap-2 mb-1">
+                        🎨 Exploration Layout & Design, Panels, and Animations
+                     </h5>
+                     <p class="pl-6 text-gray-300 leading-relaxed mb-4">
+                        Designed how infomation would be shown through different panels, and generated all panels relating to the exploration unit. Scripted elastic UI animations using math curves to create pop-in animations for discovered resources.
+                     </p>
+
+                     <div class="pl-6 grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+                        <div class="bg-gray-950 rounded-lg border border-gray-800 overflow-hidden aspect-video relative shadow-md">
+                           <img src="images/panel-transition.gif" alt="Panel Transition Animation" class="w-full h-full object-cover cursor-pointer hover:opacity-90 transition" onclick="openImageModal(this)">
+                        </div>
+                        <div class="bg-gray-950 rounded-lg border border-gray-800 overflow-hidden aspect-video relative shadow-md">
+                           <img src="images/elastic-rewards-pop.gif" alt="Elastic Reward Pop Animation" class="w-full h-full object-cover cursor-pointer hover:opacity-90 transition" onclick="openImageModal(this)">
+                        </div>
+                     </div>
+
+                     <p class="pl-6 text-xs text-gray-500 italic flex flex-wrap gap-1 items-center">
+                        <span>Click to view code:</span>
+                        <a href="https://gist.github.com/zachveldman/428ac83e63d21a60a04509e61cb0a5db" target="_blank" class="text-emerald-400 font-mono hover:underline bg-gray-850 px-1.5 py-0.5 rounded border border-gray-800 hover:bg-emerald-950/30 transition">EventUIController.cs ↗</a>
+                     </p>
+                  </div>
+
+               </div>
+            </div>
+
+            <div class="mt-6 flex flex-wrap items-center gap-4 border-t border-gray-700/50 pt-4">
+               <a href="https://github.com/dakota-craver/Tycoon" target="_blank" class="text-sm text-emerald-400 hover:underline inline-flex items-center">
+                  View Team GitHub Repository &rarr;
+               </a>
+               <span class="text-gray-700">|</span>
+               <a href="https://gist.github.com/zachveldman" target="_blank" class="text-sm text-blue-400 hover:underline inline-flex items-center">
+                  💻 View Entire Gist Directory &rarr;
+               </a>
+            </div>
+
+            <div id="imageModal" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-md flex items-center justify-center p-4 transition-all duration-300" onclick="closeImageModal()">
+               <div class="relative max-w-4xl max-h-[90vh]">
+                  <button onclick="closeImageModal()" class="absolute -top-12 right-0 text-white bg-gray-800 hover:bg-gray-700 px-3 py-1.5 rounded-lg transition text-sm font-bold cursor-pointer">
+                     ✕ Close
+                  </button>
+                  <img id="lightboxImage" src="" alt="Fullscreen Preview" class="max-w-full max-h-[80vh] rounded-lg shadow-2xl border border-gray-750 transform scale-95 transition-transform duration-300" onclick="event.stopPropagation()">
+               </div>
+            </div>
+         </div>
+
+         <div class="bg-gray-800 border border-gray-700 rounded-lg p-6 shadow-lg">
+            <div class="flex justify-between items-start flex-wrap gap-2">
+               <h3 class="text-xl font-bold text-white"> Unix Scheduler Simulator</h3>
+               <span class="text-xs bg-emerald-950 text-emerald-300 px-2.5 py-1 rounded font-mono">C / Systems Programming</span>
+            </div>
+            <p class="text-sm text-gray-500 mt-1 italic">Operating Systems Class Project</p>
+
+            <p class="text-gray-300 mt-4 leading-relaxed">
+               I developed a program that simulates how a Unix operating system kernel manages workloads. The simulation uses probabilities to mimic the unpredictability of a real-world environment. The engine dynamically moves processes through their entire life cycle, tracking whether it's Ready (R), Running (N), or Blocked (B) by I/O operations.
+            </p>
+
+            <div class="mt-5 bg-gray-900 p-4 rounded-xl border border-gray-700">
+               <h4 class="text-sm font-semibold text-emerald-400 uppercase tracking-wider mb-2">Technical Execution</h4>
+               <ul class="list-disc list-inside text-sm text-gray-400 space-y-1.5 pl-1">
+                  <li><strong class="text-gray-200">State Transitions:</strong> Programmed the CPU context-switching logic to swap running tasks whenever their quantum time slice expires or block them when process is I/O-bound.</li>
+                  <li><strong class="text-gray-200">Process Linked List:</strong> Process queues and priorities were managed by a linked list with dummy header and trailer nodes, to aid with more efficient insertions and deletions.</li>
+                  <li><strong class="text-gray-200">Live Process Display:</strong> Designed a command line terminal view that prints the entire process table immediately before and after each CPU context switch.</li>
+               </ul>
+            </div>
+
+            <div class="mt-5 flex items-center gap-3">
+               <button onclick="openModal()" class="inline-flex items-center justify-center bg-emerald-500 hover:bg-emerald-600 text-gray-950 font-bold text-sm px-5 py-2.5 rounded-lg shadow-md transition duration-200 transform hover:-translate-y-0.5 cursor-pointer">
+                  🔍 View Source Code File (scheduler.c)
+               </button>
+            </div>
+         </div>
+
+      </div>
+   </main>
+
+   <div id="codeModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 transition-all duration-300">
+      <div class="bg-gray-900 border border-gray-700 rounded-xl w-full max-w-4xl h-[85vh] flex flex-col shadow-2xl overflow-hidden transform scale-95 transition-transform duration-300" id="modalBox">
+
+         <div class="bg-gray-850 px-6 py-4 border-b border-gray-700 flex justify-between items-center shrink-0">
+            <div>
+               <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                  📄 scheduler.c <span class="text-xs font-normal bg-gray-800 text-gray-400 border border-gray-700 rounded px-1.5 py-0.5 ml-2 font-mono">C Source File</span>
+               </h3>
+            </div>
+            <button onclick="closeModal()" class="text-gray-400 hover:text-white bg-gray-800 hover:bg-gray-700 p-2 rounded-lg transition text-sm font-bold cursor-pointer">
+               ✕ Close
+            </button>
+         </div>
+
+         <div class="p-6 overflow-y-auto flex-1 custom-scrollbar bg-[#2d2d2d]">
+            <pre class="m-0 bg-transparent p-0"><code class="language-c">/*******************************************************************************/
+/*                                                                             */
+/* Program Name: scheduler.c - Simulates a UNIX scheduler                      */
+/* Author:       Zachary Veldman                                               */ 
+/* Installation: Pensacola Christian College, Pensacola, Florida               */
+/* Course:       CS326, Operating Systems                                      */
+/* Date Written: April 4, 2025                                                 */
+/*                                                                             */
+/*******************************************************************************/
+
+/*******************************************************************************/
+/* I pledge this assignment is my own first time work.                         */
+/* I pledge I did not copy or try to copy work from the Internet.              */
+/* I pledge I did not copy or try to copy work from any student.               */
+/* I pledge I did not copy or try to copy work from any where else.            */
+/* I pledge the only person I asked for help from was my teacher.              */
+/* I pledge I did not attempt to help any student on this assignment.          */
+/* I understand if I violate this pledge I will receive a 0 grade.             */
+/*                                                                             */
+/*                      Signed:       Zachary Veldman                          */
+/*                                                                             */
+/*******************************************************************************/
+
+#include &lt;stdio.h&gt;  /* printf, scanf, rand                                     */
+#include &lt;stdlib.h&gt; /* malloc, exit                                            */
+
+/*******************************************************************************/
+/*                               Symbolic Constants                            */
+/*******************************************************************************/
+#define HEADER_ALLOC_ERR  1   /* Can't alloc header memory                     */
+#define TRAILER_ALLOC_ERR 2   /* Can't alloc trailer memory                    */
+#define PROCESS_ALLOC_ERR 3   /* Can't alloc memory for new process            */
+#define MAX_ID            100 /* Max process ID before scheduler stop          */
+#define MAX_PROCESSES     10  /* Max amount of processes in the table          */
+#define TRAILER_PRI       6   /* Priority of the list trailer                  */
+#define INITIAL_PROCESSES 5   /* Number of processes initialized into the      */
+                              /* process table                                 */
+#define MAX_MAXTIME       18  /* Max value of a process's max_time             */
+#define CPU_BOUND_BLKTIME 6   /* blk_time for CPU bound processes              */
+#define MAX_IO_BLKTIME    5   /* Max blk_time for I/O bound processes          */
+#define CPU_BOUND_ODDS    3   /* The chance a process is CPU bound             */
+#define NEW_PROCESS_ODDS  5   /* The chance a new process is added             */
+#define UNBLOCK_ODDS      20  /* The chance a process is unblocked             */
+
+/*******************************************************************************/
+/*                               Program Structures                            */
+/*******************************************************************************/
+/* A table entry                                                               */
+struct process
+{
+   int            blk_time,        /* Time until process is blocked            */
+                  cpu_used,        /* Clock ticks used by the process          */
+                  max_time,        /* CPU time needed by the process           */
+                  pid,             /* The process's ID                         */
+                  pri,             /* Priority of the process                  */
+                  quantum_used,    /* Quantum used by the process              */
+                  wait_ticks;      /* Time the process has waited              */
+   char           state;           /* Current state of the process             */
+   struct process *p_next_process; /* Points to the next process               */
+};
+
+/*******************************************************************************/
+/*                         Function Prototypes                                 */
+/*******************************************************************************/
+struct process *initialize_table();
+void print_table(struct process *p_process_table, int num_of_processes);
+struct process *new_running(struct process *p_process_table);
+void block_process(struct process *p_process_table, struct process *p_blocked);
+void add_process(struct process *p_process_table, int next_pid);
+void unblock_processes(struct process *p_process_table);
+void add_clock_tick(struct process *p_process_table);
+void terminate_process(struct process *p_process_table, struct process *p_finished);
+
+/*******************************************************************************/
+/*                              Main Function                                  */
+/*******************************************************************************/
+int main()
+{
+   int            next_pid,           /* Next process ID                       */
+                  num_of_processes;   /* Number of processes in the process    */
+                                      /* table                                 */
+   struct process *p_running_process, /* Points to the running process         */
+                  *p_table;           /* Points to the process table           */
+
+   /* Initialize the process table                                             */
+   p_table          = initialize_table();
+   next_pid         = INITIAL_PROCESSES + 1;
+   num_of_processes = INITIAL_PROCESSES;
+
+   printf("\n\nBEFORE SCHEDULING CPU:  Next PID = %2d", next_pid);
+   printf(",  Number of Processes = %2d", num_of_processes);
+   print_table(p_table, num_of_processes);
+
+   p_running_process = new_running(p_table);
+   printf("\n\nAFTER SCHEDULING CPU:  Next PID = %2d", next_pid);
+   printf(",  Number of Processes = %2d", num_of_processes);
+   print_table(p_table, num_of_processes);
+
+   /* Loop running processes until max number of processes have run            */
+   while (next_pid &lt;= MAX_ID)
+   {
+      /* Check if a process is currently running                               */
+      while (p_running_process == NULL)
+      {
+         p_running_process = new_running(p_table);
+         unblock_processes(p_table);
+         add_clock_tick(p_table);
+      }
+
+      /* Terminate the running process if it has finished its task             */
+      if(p_running_process-&gt;cpu_used == p_running_process-&gt;max_time)
+      {
+         printf("\n\nBEFORE SCHEDULING CPU:  Next PID = %2d", next_pid);
+         printf(",  Number of Processes = %2d", num_of_processes);
+         print_table(p_table, num_of_processes);
+
+         terminate_process(p_table, p_running_process);
+         p_running_process = new_running(p_table);
+         num_of_processes--;
+
+         printf("\n\nAFTER SCHEDULING CPU:  Next PID = %2d", next_pid);
+         printf(",  Number of Processes = %2d", num_of_processes);
+         print_table(p_table, num_of_processes);
+      }
+      /* Preempt the running process if it has used all its quantum            */ 
+      else if(p_running_process-&gt;quantum_used == p_running_process-&gt;blk_time)
+      {
+         printf("\n\nBEFORE SCHEDULING CPU:  Next PID = %2d", next_pid);
+         printf(",  Number of Processes = %2d", num_of_processes);
+         print_table(p_table, num_of_processes);
+
+         block_process(p_table, p_running_process);
+         p_running_process = new_running(p_table);
+
+         printf("\n\nAFTER SCHEDULING CPU:  Next PID = %2d", next_pid);
+         printf(",  Number of Processes = %2d", num_of_processes);
+         print_table(p_table, num_of_processes);
+      }
+
+      /* Possibly add a new process to the process table                       */
+      if(num_of_processes &lt; MAX_PROCESSES && (rand() % NEW_PROCESS_ODDS) == 0)
+      {
+         add_process(p_table, next_pid);
+         next_pid++;
+         num_of_processes++;
+      }
+
+      /* Give each blocked process the chance to become ready                  */
+      unblock_processes(p_table);
+
+      /* Add one clock tick to all necessary fields of processes               */
+      add_clock_tick(p_table);
+   }
+
+   /* Release the memory allocated to the process table                        */
+   p_running_process = p_table-&gt;p_next_process;
+   while(p_running_process-&gt;pri != TRAILER_PRI)
+   {
+      free(p_table);
+      p_table = p_running_process;
+      p_running_process = p_table-&gt;p_next_process;
+   }
+   free(p_table);
+   free(p_running_process);
+
+   return 0;
+}
+
+/*******************************************************************************/
+/*                         Initialize the process table                        */
+/*******************************************************************************/
+struct process *initialize_table()
+{
+   int            current_pid = 1;    /* ID of process initializing            */
+   struct process *p_current_process, /* Points to the process being           */
+                                      /* initialized                           */
+                  *p_header,          /* Points to the list header             */
+                  *p_trailer;         /* Points to the list trailer            */
+
+   /* Create a new process to be the list header                               */
+   if((p_header = (struct process*)malloc(sizeof(struct process))) == NULL)
+   {
+      printf("\nError #%d occurred in initialize_table.", HEADER_ALLOC_ERR);             
+      printf("\nCannot allocate memory for the list header.");
+      printf("\nThe program is aborting."); 
+      exit(HEADER_ALLOC_ERR);
+   }
+   p_header-&gt;pri = -1;
+
+   /* Allocate memory for the first process in the process table               */
+   if((p_current_process = (struct process*)malloc(sizeof(struct process))) == NULL)
+   {
+      printf("\nError #%d occurred in initialize_table.", PROCESS_ALLOC_ERR);
+      printf("\nCannot allocate memory for a new process.");
+      printf("\nThe program is aborting.");
+      exit(PROCESS_ALLOC_ERR);
+   }
+   p_header-&gt;p_next_process = p_current_process;
+
+   /* Loop adding processes to the table until it has the desired number of    */
+   /* processes                                                                */
+   while(current_pid &lt;= INITIAL_PROCESSES)
+   {
+      p_current_process-&gt;pid            = current_pid;
+      p_current_process-&gt;cpu_used       = 0;
+      p_current_process-&gt;max_time       = (rand() % MAX_MAXTIME) + 1;
+      p_current_process-&gt;state          = 'R';
+      p_current_process-&gt;pri            = 0;
+      p_current_process-&gt;quantum_used   = 0;
+      if ((rand() % CPU_BOUND_ODDS) == 0)
+         p_current_process-&gt;blk_time    = CPU_BOUND_BLKTIME;
+      else
+         p_current_process-&gt;blk_time    = (rand() % MAX_IO_BLKTIME) + 1;
+      p_current_process-&gt;wait_ticks     = 0;
+      p_current_process-&gt;p_next_process = NULL;
+
+      if (current_pid &lt; INITIAL_PROCESSES)
+      {
+         if((p_current_process-&gt;p_next_process = (struct process*)
+            malloc(sizeof(struct process))) == NULL)
+         {
+            printf("\nError #%d occurred in initialize_table.", PROCESS_ALLOC_ERR);
+            printf("\nCannot allocate memory for a new process.");
+            printf("\nThe program is aborting. "); 
+            exit(PROCESS_ALLOC_ERR);
+         }
+         p_current_process = p_current_process-&gt;p_next_process;
+      }
+      current_pid++;
+   }
+
+   /* Create a new process to be the list trailer                              */
+   if((p_trailer = (struct process*)malloc(sizeof(struct process))) == NULL)
+   {
+      printf("\nError #%d occurred in initialize_table.", TRAILER_ALLOC_ERR);
+      printf("\nCannot allocate memory for the list trailer.");
+      printf("\nThe program is aborting.");
+      exit(TRAILER_ALLOC_ERR);
+   }
+   p_current_process-&gt;p_next_process = p_trailer;
+   p_trailer-&gt;pri                    = TRAILER_PRI;
+
+   return p_header;
+}
+
+/*******************************************************************************/
+/*                            Print the process table                          */
+/*******************************************************************************/
+void print_table(struct process *p_process_table, int num_of_processes)
+{
+   p_process_table = p_process_table-&gt;p_next_process;
+   printf("\nPID   CPU Used   MAX Time   STATE   PRI   ");
+   printf("QUANTUM USED   BLK TIME   WAIT TKS");
+
+   while (p_process_table-&gt;pri &lt; TRAILER_PRI)
+   {
+      printf("\n%3d%8d%11d%9c%8d%10d%13d%12d", p_process_table-&gt;pid,
+         p_process_table-&gt;cpu_used, 
+         p_process_table-&gt;max_time,
+         p_process_table-&gt;state,
+         p_process_table-&gt;pri,
+         p_process_table-&gt;quantum_used,
+         p_process_table-&gt;blk_time,
+         p_process_table-&gt;wait_ticks);
+
+      p_process_table = p_process_table-&gt;p_next_process;
+   }
+   return;
+}
+
+/*******************************************************************************/
+/*                          Select a new process to run                        */
+/*******************************************************************************/
+struct process *new_running(struct process *p_process_table)
+{
+   p_process_table = p_process_table-&gt;p_next_process;
+
+   while (p_process_table-&gt;state == 'B')
+      p_process_table = p_process_table-&gt;p_next_process;
+
+   if(p_process_table-&gt;pri == TRAILER_PRI)
+      p_process_table = NULL;
+   else
+      p_process_table-&gt;state = 'N';
+
+   return p_process_table;
+}
+
+/*******************************************************************************/
+/* Remove a blocked process from the table, update its priority, and reinsert  */
+/*                       it in the appropriate position                        */
+/*******************************************************************************/
+void block_process(struct process *p_process_table, struct process *p_blocked)
+{
+   struct process *p_current_process;
+
+   p_current_process = p_process_table;
+
+   /* Remove the blocked process from the process table                        */
+   while (p_process_table-&gt;p_next_process != p_blocked)
+      p_process_table = p_process_table-&gt;p_next_process;
+
+   p_process_table-&gt;p_next_process = p_blocked-&gt;p_next_process;
+
+   /* Calculate process's new priority and add it back into the table          */ 
+   if(p_blocked-&gt;blk_time == 6)
+   {
+      p_blocked-&gt;state = 'R';
+      p_blocked-&gt;pri   = ((abs(p_blocked-&gt;pri) + p_blocked-&gt;quantum_used) *
+                             0.5f) + 0.5f;
+      p_blocked-&gt;quantum_used = 0;
+      while(p_current_process-&gt;p_next_process-&gt;pri &lt;= p_blocked-&gt;pri ||
+            p_current_process-&gt;p_next_process-&gt;pri &lt; 0)
+         p_current_process = p_current_process-&gt;p_next_process;
+
+      p_blocked-&gt;p_next_process = p_current_process-&gt;p_next_process;
+      p_current_process-&gt;p_next_process = p_blocked;
+   }
+   else
+   {
+      p_blocked-&gt;state        = 'B';
+      p_blocked-&gt;pri          = -1 * ((abs(p_blocked-&gt;pri) + 
+                                   p_blocked-&gt;quantum_used) * 0.5f) - 0.5f;
+      p_blocked-&gt;quantum_used = 0;
+      while(p_current_process-&gt;p_next_process-&gt;pri &gt;= p_blocked-&gt;pri && 
+            p_current_process-&gt;p_next_process-&gt;pri &lt; 0)
+         p_current_process = p_current_process-&gt;p_next_process;
+
+      p_blocked-&gt;p_next_process = p_current_process-&gt;p_next_process;
+      p_current_process-&gt;p_next_process = p_blocked;
+   }
+   return;
+}
+
+/*******************************************************************************/
+/*                     Add a new process to the process table                  */
+/*******************************************************************************/
+void add_process(struct process *p_process_table, int next_pid)
+{
+   struct process *p_new_process;
+
+   while(p_process_table-&gt;p_next_process-&gt;pri &lt;= 0)
+      p_process_table = p_process_table-&gt;p_next_process;
+
+   if((p_new_process = (struct process*)malloc(sizeof(struct process))) == NULL)
+   {
+      printf("\nError #%d occurred in add_process.", PROCESS_ALLOC_ERR);
+      printf("\nCannot allocate memory for the list header.");
+      printf("\nThe program is aborting. ");
+      exit(PROCESS_ALLOC_ERR);
+   }
+   p_new_process-&gt;p_next_process   = p_process_table-&gt;p_next_process;
+   p_process_table-&gt;p_next_process = p_new_process;
+   p_new_process-&gt;pid              = next_pid;
+   p_new_process-&gt;cpu_used         = 0;
+   p_new_process-&gt;max_time         = (rand() % MAX_MAXTIME) + 1;
+   p_new_process-&gt;state            = 'R';
+   p_new_process-&gt;pri              = 0;
+   p_new_process-&gt;quantum_used     = 0;
+   if((rand() % CPU_BOUND_ODDS) == 0)
+      p_new_process-&gt;blk_time      = CPU_BOUND_BLKTIME;
+   else
+      p_new_process-&gt;blk_time      = (rand()% MAX_IO_BLKTIME) + 1;
+   p_new_process-&gt;wait_ticks       = 0;
+
+   return;
+}
+
+/*******************************************************************************/
+/*             Give each blocked process the chance to become ready            */
+/*******************************************************************************/
+void unblock_processes(struct process *p_process_table)
+{
+   p_process_table = p_process_table-&gt;p_next_process;
+
+   while(p_process_table-&gt;pri &lt; TRAILER_PRI)
+   {
+      if(p_process_table-&gt;state == 'B' && (rand() % UNBLOCK_ODDS) == 0)
+         p_process_table-&gt;state = 'R';
+      p_process_table = p_process_table-&gt;p_next_process;
+   }
+   return;
+}
+
+/*******************************************************************************/
+/*        Add necessary clock ticks to each process in the process table       */
+/*******************************************************************************/
+void add_clock_tick(struct process *p_process_table)
+{
+   p_process_table = p_process_table-&gt;p_next_process;
+
+   while(p_process_table-&gt;pri &lt; TRAILER_PRI)
+   {
+      if(p_process_table-&gt;state == 'R')
+         p_process_table-&gt;wait_ticks++;
+      if(p_process_table-&gt;state == 'N')
+      {
+         p_process_table-&gt;cpu_used++;
+         p_process_table-&gt;quantum_used++;
+      }
+      p_process_table = p_process_table-&gt;p_next_process;
+   }
+   return;
+}
+
+/*******************************************************************************/
+/*                    Terminate a process in the process table                 */
+/*******************************************************************************/
+void terminate_process(struct process *p_process_table, struct process *p_finished)
+{
+   while(p_process_table-&gt;p_next_process != p_finished)
+      p_process_table = p_process_table-&gt;p_next_process;
+
+   p_process_table-&gt;p_next_process = p_finished-&gt;p_next_process;
+   free(p_finished);
+
+   return;
+}</code></pre>
+         </div>
+      </div>
+   </div>
+
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-c.min.js"></script>
+
+   <script>
+      const modal = document.getElementById('codeModal');
+      const modalBox = document.getElementById('modalBox');
+
+      function openModal() {
+         modal.classList.remove('hidden');
+         setTimeout(() => {
+            modalBox.classList.remove('scale-95');
+            modalBox.classList.add('scale-100');
+         }, 10);
+         document.body.style.overflow = 'hidden'; // Lock background body scrolling
+      }
+
+      function closeModal() {
+         modalBox.classList.remove('scale-100');
+         modalBox.classList.add('scale-95');
+         setTimeout(() => {
+            modal.classList.add('hidden');
+         }, 150);
+         document.body.style.overflow = ''; // Unlock background body scrolling
+      }
+
+      modal.addEventListener('click', function (e) {
+         if (e.target === modal) {
+            closeModal();
+         }
+      });
+
+      const imgModal = document.getElementById('imageModal');
+      const lightboxImg = document.getElementById('lightboxImage');
+
+      function openImageModal(element) {
+         lightboxImg.src = element.src;
+         imgModal.classList.remove('hidden');
+         setTimeout(() => {
+            lightboxImg.classList.remove('scale-95');
+            lightboxImg.classList.add('scale-100');
+         }, 10);
+         document.body.style.overflow = 'hidden';
+      }
+
+      function closeImageModal() {
+         lightboxImg.classList.remove('scale-100');
+         lightboxImg.classList.add('scale-95');
+         setTimeout(() => {
+            imgModal.classList.add('hidden');
+         }, 150);
+         document.body.style.overflow = '';
+      }
+   </script>
+</body>
+</html>
